@@ -10,5 +10,3 @@ A collection of small analytical projects and statistical experiments - each one
 | [`household-deposits-forecast`](./household-deposits-forecast/) | Time series forecasting of household deposits in Romania and Denmark using ARIMA and ARIMA-GARCH models |
 
 ---
-
-*Each subfolder contains its own README with full project details.*
