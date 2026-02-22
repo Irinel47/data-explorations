@@ -1,6 +1,6 @@
 # data-explorations
 
-A collection of small analytical projects and statistical experiments — each one a focused deep-dive into a specific concept, dataset, or methodology.
+A collection of small analytical projects and statistical experiments - each one a focused deep-dive into a specific concept, dataset or methodology.
 
 ## Projects
 
